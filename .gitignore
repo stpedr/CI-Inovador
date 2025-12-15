@@ -1,0 +1,20 @@
+# Logs e binários
+*.log
+*.bak
+*.swp
+*.o
+*.a
+
+# Python
+__pycache__/
+*.pyc
+venv/
+.venv/
+.pytest_cache/
+
+# Documentos
+*.aux
+*.out
+*.toc
+# Arquivos de editores de texto/IDE (ex: VS Code)
+.vscode/
